@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Nossos Momentos ❤️</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#050505;
+    color:white;
+    font-family:Arial,Helvetica,sans-serif;
+    text-align:center;
+    overflow-x:hidden;
+}
+
+body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+    background-image:
+    radial-gradient(white 1px,transparent 1px),
+    radial-gradient(white 1px,transparent 1px);
+    background-size:180px 180px;
+    opacity:.25;
+    z-index:-1;
+}
+
+h1{
+    margin:40px 20px 15px;
+    font-size:34px;
+    color:#ff4d79;
+}
+
+p{
+    margin-bottom:40px;
+    color:#ddd;
+    font-size:18px;
+}
+
+.galeria{
+    width:100%;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:50px;
+    padding-bottom:60px;
+}
+
+.foto{
+    width:90%;
+    max-width:380px;
+    background:#111;
+    padding:12px;
+    border-radius:20px;
+    box-shadow:0 0 25px rgba(255,50,90,.4);
+    transform:translateY(80px);
+    opacity:0;
+    transition:1s;
+}
+
+.foto.show{
+    transform:translateY(0);
+    opacity:1;
+}
+
+.foto img{
+    width:100%;
+    border-radius:15px;
+}
+
+.foto span{
+    display:block;
+    margin-top:12px;
+    font-size:18px;
+    color:#ff9ab5;
+}
+
+@media(max-width:768px){
+
+h1{
+    font-size:28px;
+}
+
+p{
+    font-size:16px;
+}
+
+.foto{
+    width:92%;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>❤️ Nossos Momentos ❤️</h1>
+
+<p>te amoooooooooouuuuuu mtttttouuuuu. ❤️</p>
+
+<div class="galeria">
+
+<div class="foto">
+<img src="fts/ft1.JPEG" alt="Foto 1">
+<span>❤️ Nosso momento 1</span>
+</div>
+
+<div class="foto">
+<img src="fts/ft2.JPEG" alt="Foto 2">
+<span>❤️ Nosso momento 2</span>
+</div>
+
+<div class="foto">
+<img src="fts/ft3.JPEG" alt="Foto 3">
+<span>❤️ Nosso momento 3</span>
+</div>
+
+<div class="foto">
+<img src="fts/ft4.JPEG" alt="Foto 4">
+<span>❤️ Nosso momento 4</span>
+</div>
+
+<div class="foto">
+<img src="fts/ft5.JPEG" alt="Foto 5">
+<span>❤️ Nosso momento 5</span>
+</div>
+
+<div class="foto">
+<img src="fts/ft6.JPEG" alt="Foto 6">
+<span>❤️ Nosso momento 6</span>
+</div>
+
+<div class="foto">
+<img src="fts/ft7.JPEG" alt="Foto 7">
+<span>❤️ Nosso momento 7</span>
+</div>
+
+<div class="foto">
+<img src="fts/ft8.JPEG" alt="Foto 8">
+<span>❤️ Nosso momento 8</span>
+</div>
+
+<div class="foto">
+<img src="fts/ft9.JPEG" alt="Foto 9">
+<span>❤️ Nosso momento 9</span>
+</div>
+
+<div class="foto">
+<img src="fts/ft10.JPEG" alt="Foto 10">
+<span>❤️ Nosso momento 10</span>
+</div>
+
+</div>
+
+<script>
+
+const fotos=document.querySelectorAll(".foto");
+
+function aparecer(){
+
+    fotos.forEach(foto=>{
+
+        const topo=foto.getBoundingClientRect().top;
+
+        if(topo<window.innerHeight-100){
+            foto.classList.add("show");
+        }
+
+    });
+
+}
+
+window.addEventListener("scroll",aparecer);
+
+aparecer();
+
+</script>
+
+</body>
+</html>
